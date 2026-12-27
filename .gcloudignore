@@ -1,0 +1,8 @@
+# Antigravity Apps Starter Tier 使用 --no-build 直接上传工作区
+# 注意：不要忽略 node_modules/，否则容器启动会找不到依赖
+.git
+.gitignore
+.env
+data/
+*.log
+.DS_Store

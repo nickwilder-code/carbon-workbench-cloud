@@ -1,0 +1,16 @@
+{
+  "name": "carbon-workbench-cloud",
+  "version": "1.0.0",
+  "description": "碳基工作台 · 云端轻量化测试版（支持本地预览与 Antigravity Apps Cloud Run + Firestore + Google Sign-In 一键部署）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase-admin": "^13.0.2"
+  }
+}
